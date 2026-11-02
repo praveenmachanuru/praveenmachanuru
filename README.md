@@ -1,16 +1,56 @@
-## Hi there 👋
+# Praveen Kumar Reddy Machanuru
 
-<!--
-**praveenmachanuru/praveenmachanuru** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Talent Acquisition Executive | Technical Recruitment | Talent Sourcing**
+Hyderabad, Telangana, India
 
-Here are some ideas to get you started:
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-praveenkumarreddym-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/praveenkumarreddym/)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## About me
+
+I'm a Talent Acquisition Executive at Satus Smart Solutions in Hyderabad, hiring for IT and non-IT roles across software, engineering, aerospace, finance, healthcare and sales. I hold an MBA in Human Resource Management and a BSc in Computers.
+
+Before moving into HR, I worked for over four years as a 3D artist at Foyr, Amazon and Vee Technologies. That background helps me understand how creative and technical professionals work, and what they look for in a role.
+
+## What I do
+
+- Source candidates on LinkedIn and Naukri using Boolean search and structured sourcing methods
+- Screen resumes against skills, experience, location, compensation and notice period
+- Run first-round screening calls and coordinate interviews with hiring managers
+- Write job descriptions, hiring posts and recruitment posters
+- Keep recruitment trackers and candidate pipelines up to date
+
+## Roles I hire for
+
+- **IT and software:** C++, Linux, IT support, Data Engineer, Analyst, software development
+- **Engineering and aerospace:** avionics, PCB design, structural analysis
+- **Enterprise applications:** Oracle Fusion Finance and HCM
+- **Healthcare:** healthcare business analysis
+
+## Tools and methods
+
+LinkedIn · Naukri · Naukri ResDex · Boolean search · AI-assisted sourcing · Applicant Tracking Systems · Resume databases · Recruitment trackers · Screening frameworks · Employer branding content
+
+
+## Experience
+
+| Role | Company | Period |
+|---|---|---|
+| Talent Acquisition Executive | Satus Smart Solutions | Sep 2026 – Present |
+| Human Resources Intern | Satus Smart Solutions | Jun 2026 – Sep 2026 |
+| 3D Modeling and Texturing Artist | Vee Technologies | Apr 2022 – Jun 2023 |
+| 3D Artist | Amazon | Feb 2020 – Feb 2022 |
+| 3D Visualizer | Foyr | Feb 2019 – Dec 2019 |
+
+## Education and certifications
+
+- MBA, Human Resource Management: Newton's Institute of Engineering (JNTU Kakinada)
+- BSc, Computers: Acharya Nagarjuna University
+- ATS and Talent Acquisition Expert Certification
+- Employee Engagement Certification
+- Generative AI, Recruiting, and Talent Acquisition
+
+## Let's connect
+
+I'm always happy to connect with fellow recruiters, hiring managers and candidates. Message me on [LinkedIn](https://www.linkedin.com/in/praveenkumarreddym/)
