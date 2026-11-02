@@ -1,6 +1,7 @@
 # Praveen Kumar Reddy Machanuru
 
 **Talent Acquisition Executive | Technical Recruitment | Talent Sourcing**
+
 Hyderabad, Telangana, India
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-praveenkumarreddym-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/praveenkumarreddym/)
@@ -23,7 +24,7 @@ Before moving into HR, I worked for over four years as a 3D artist at Foyr, Amaz
 
 ## Roles I hire for
 
-- **IT and software:** C++, Linux, IT support, Data Engineer, Analyst, software development
+- **IT and software:** IT and software: C++, Linux, IT support, software development, data engineering
 - **Engineering and aerospace:** avionics, PCB design, structural analysis
 - **Enterprise applications:** Oracle Fusion Finance and HCM
 - **Healthcare:** healthcare business analysis
@@ -31,6 +32,14 @@ Before moving into HR, I worked for over four years as a 3D artist at Foyr, Amaz
 ## Tools and methods
 
 LinkedIn · Naukri · Naukri ResDex · Boolean search · AI-assisted sourcing · Applicant Tracking Systems · Resume databases · Recruitment trackers · Screening frameworks · Employer branding content
+
+ ## A Boolean search I use
+
+   Example for sourcing a C++ developer on Linux in Hyderabad:
+
+  ```
+("C++" OR "C plus plus") AND (Linux OR Unix) AND (Hyderabad OR Secunderabad) NOT (intern OR trainee)
+```
 
 
 ## Experience
