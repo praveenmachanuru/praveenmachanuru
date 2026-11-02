@@ -24,7 +24,7 @@ Before moving into HR, I worked for over four years as a 3D artist at Foyr, Amaz
 
 ## Roles I hire for
 
-- **IT and software:** IT and software: C++, Linux, IT support, software development, data engineering
+- **IT and software:** C++, Linux, IT support, software development, data engineering
 - **Engineering and aerospace:** avionics, PCB design, structural analysis
 - **Enterprise applications:** Oracle Fusion Finance and HCM
 - **Healthcare:** healthcare business analysis
