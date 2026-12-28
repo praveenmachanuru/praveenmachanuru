@@ -10,24 +10,24 @@ Hyderabad, Telangana, India
 
 ## About me
 
-I'm a Talent Acquisition Executive at Satus Smart Solutions in Hyderabad, hiring for IT and non-IT roles across software, engineering, aerospace, finance, healthcare and sales. I hold an MBA in Human Resource Management and a BSc in Computers.
+I'm a Talent Acquisition Executive at Satus Smart Solutions in Hyderabad, hiring for IT roles across software, engineering, aerospace, finance, healthcare and sales. I hold an MBA in Human Resource Management and a BSc in Computers.
 
-Before moving into HR, I worked for over four years as a 3D artist at Foyr, Amazon and Vee Technologies. That background helps me understand how creative and technical professionals work, and what they look for in a role.
+Before moving into HR, I worked for over 4+ years as a 3D artist at Foyr, Amazon and Vee Technologies. That background helps me understand how creative and technical professionals work, and what they look for in a role.
 
 ## What I do
 
-- Source candidates on LinkedIn and Naukri using Boolean search and structured sourcing methods
-- Screen resumes against skills, experience, location, compensation and notice period
-- Run first-round screening calls and coordinate interviews with hiring managers
-- Write job descriptions, hiring posts and recruitment posters
-- Keep recruitment trackers and candidate pipelines up to date
+- Source candidates on LinkedIn and Naukri using Boolean search and structured sourcing methods.
+- Screen resumes against skills, experience, location, compensation and notice period.
+- Run first-round screening calls and coordinate interviews with hiring managers.
+- Write job descriptions, hiring posts and recruitment posters and more.
+- Keep recruitment trackers and candidate pipelines up to date.
 
 ## Roles I hire for
 
-- **IT and software:** C++, Linux, IT support, software development, data engineering
-- **Engineering and aerospace:** avionics, PCB design, structural analysis
+- **IT and software:** C++, Linux, IT support, software development, data engineering, SDE, Testers
+- **Engineering and aerospace:** avionics, PCB design, structural analysis, Embedded system
 - **Enterprise applications:** Oracle Fusion Finance and HCM
-- **Healthcare:** healthcare business analysis
+- **Healthcare:** healthcare business analysis, Sales, SDE
 
 ## Tools and methods
 
@@ -59,6 +59,8 @@ LinkedIn · Naukri · Naukri ResDex · Boolean search · AI-assisted sourcing ·
 - ATS and Talent Acquisition Expert Certification
 - Employee Engagement Certification
 - Generative AI, Recruiting, and Talent Acquisition
+- POSH Training
+- Compensation and Benefits Certification
 
 ## Let's connect
 
